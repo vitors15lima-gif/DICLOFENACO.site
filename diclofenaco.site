@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Diclofenaco - Estudo Completo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'agua-verde': {
+                            100: '#e0f2f1',
+                            200: '#b2dfdb',
+                            300: '#80cbc4',
+                            400: '#4db6ac',
+                            500: '#26a69a',
+                            600: '#00897b',
+                            700: '#00796b',
+                            800: '#00695c',
+                            900: '#004d40',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-agua-verde-100 min-h-screen font-sans">
+    <header class="bg-agua-verde-700 text-white py-6 px-4 text-center shadow-md">
+        <h1 class="text-3xl font-bold mb-2">Diclofenaco</h1>
+        <p class="text-agua-verde-200">Estudo Completo sobre o Diclofenaco</p>
+    </header>
+
+    <nav class="bg-agua-verde-600 text-white py-4 px-4 sticky top-0 z-10 shadow-md">
+        <div class="container mx-auto flex flex-wrap justify-center gap-2">
+            <button onclick="scrollToSection('uso')" class="bg-agua-verde-500 hover:bg-agua-verde-400 text-white px-4 py-2 rounded-lg transition-colors">Para que serve</button>
+            <button onclick="scrollToSection('efeitos')" class="bg-agua-verde-500 hover:bg-agua-verde-400 text-white px-4 py-2 rounded-lg transition-colors">Efeitos Colaterais</button>
+            <button onclick="scrollToSection('grupos')" class="bg-agua-verde-500 hover:bg-agua-verde-400 text-white px-4 py-2 rounded-lg transition-colors">Grupos Funcionais</button>
+            <button onclick="scrollToSection('cadeia')" class="bg-agua-verde-500 hover:bg-agua-verde-400 text-white px-4 py-2 rounded-lg transition-colors">Classificação</button>
+            <button onclick="scrollToSection('caracteristicas')" class="bg-agua-verde-500 hover:bg-agua-verde-400 text-white px-4 py-2 rounded-lg transition-colors">Características</button>
+            <button onclick="scrollToSection('formula')" class="bg-agua-verde-500 hover:bg-agua-verde-400 text-white px-4 py-2 rounded-lg transition-colors">Fórmula</button>
+        </div>
+    </nav>
+
+    <main class="container mx-auto px-4 py-8 max-w-4xl">
+        <section id="intro" class="mb-12 text-center">
+            <h2 class="text-2xl font-bold text-agua-verde-800 mb-4">O que é Diclofenaco?</h2>
+            <p class="text-gray-700 mb-6">
+                O diclofenaco é um medicamento anti-inflamatório não esteroidal (AINE) amplamente utilizado 
+                no tratamento de dores e inflamações. Descoberto na década de 1960, tornou-se um dos 
+                medicamentos mais prescritos mundialmente.
+            </p>
+            <div class="bg-white rounded-lg p-6 shadow-md">
+                <h3 class="text-xl font-semibold text-agua-verde-700 mb-3">Informações Básicas</h3>
+                <ul class="text-left list-disc list-inside space-y-2 text-gray-700">
+                    <li><strong>Nome IUPAC:</strong> Ácido 2-[2-(2,6-dicloroanilino)fenil]acético</li>
+                    <li><strong>Fórmula molecular:</strong> C<sub>14</sub>H<sub>11</sub>Cl<sub>2</sub>NO<sub>2</sub></li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="uso" class="mb-12 bg-white rounded-lg p-6 shadow-md">
+            <h2 class="text-2xl font-bold text-agua-verde-800 mb-4">Para que serve o Diclofenaco?</h2>
+            <p class="text-gray-700 mb-4">
+                O diclofenaco é utilizado principalmente como analgésico, antipirético e anti-inflamatório. 
+                Suas principais aplicações incluem:
+            </p>
+            <ul class="list-disc list-inside space-y-2 text-gray-700 mb-4">
+                <li>Tratamento de dores musculoesqueléticas</li>
+                <li>Alívio de sintomas de artrite reumatoide e osteoartrite</li>
+                <li>Redução de inflamações pós-cirúrgicas</li>
+                <li>Tratamento de dores menstruais (dismenorreia)</li>
+                <li>Alívio de enxaquecas e dores de cabeça</li>
+                <li>Tratamento de gota e outras condições inflamatórias</li>
+            </ul>
+            <div class="bg-agua-verde-100 p-4 rounded-lg border-l-4 border-agua-verde-500">
+                <p class="text-agua-verde-800"><strong>Mecanismo de ação:</strong> O diclofenaco atua inibindo as enzimas COX-1 e COX-2, responsáveis pela produção de prostaglandinas, que são mediadores inflamatórios.</p>
+            </div>
+        </section>
+
+        <section id="efeitos" class="mb-12 bg-white rounded-lg p-6 shadow-md">
+            <h2 class="text-2xl font-bold text-agua-verde-800 mb-4">Efeitos Colaterais do Uso Excessivo</h2>
+            <p class="text-gray-700 mb-4">
+                Como todo medicamento, o diclofenaco pode causar efeitos adversos, especialmente quando 
+                utilizado em doses elevadas ou por períodos prolongados:
+            </p>
+            
+            <div class="grid md:grid-cols-2 gap-6 mb-6">
+                <div class="bg-red-50 p-4 rounded-lg border-l-4 border-red-500">
+                    <h3 class="font-semibold text-red-800 mb-2">Efeitos Gastrointestinais</h3>
+                    <ul class="list-disc list-inside space-y-1 text-red-700">
+                        <li>Dor abdominal e desconforto gastrointestinal</li>
+                        <li>Náuseas e vômitos</li>
+                        <li>Úlceras gastroduodenais</li>
+                        <li>Sangramentos digestivos</li>
+                        <li>Perfuração intestinal</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-yellow-50 p-4 rounded-lg border-l-4 border-yellow-500">
+                    <h3 class="font-semibold text-yellow-800 mb-2">Efeitos Cardiovasculares</h3>
+                    <ul class="list-disc list-inside space-y-1 text-yellow-700">
+                        <li>Aumento do risco de trombose</li>
+                        <li>Infarto do miocárdio</li>
+                        <li>Acidente vascular cerebral</li>
+                        <li>Hipertensão arterial</li>
+                        <li>Insuficiência cardíaca</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-blue-50 p-4 rounded-lg border-l-4 border-blue-500">
+                    <h3 class="font-semibold text-blue-800 mb-2">Efeitos Renais</h3>
+                    <ul class="list-disc list-inside space-y-1 text-blue-700">
+                        <li>Insuficiência renal aguda</li>
+                        <li>Nefrite intersticial</li>
+                        <li>Síndrome nefrótica</li>
+                        <li>Retenção de líquidos</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-purple-50 p-4 rounded-lg border-l-4 border-purple-500">
+                    <h3 class="font-semibold text-purple-800 mb-2">Outros Efeitos</h3>
+                    <ul class="list-disc list-inside space-y-1 text-purple-700">
+                        <li>Reações alérgicas e cutâneas</li>
+                        <li>Hepatotoxicidade</li>
+                        <li>Zumbido nos ouvidos</li>
+                        <li>Tonturas e cefaleia</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="bg-agua-verde-100 p-4 rounded-lg">
+                <p class="text-agua-verde-800 font-semibold">⚠️ IMPORTANTE: O diclofenaco deve ser utilizado sob orientação médica e na menor dose eficaz pelo menor tempo possível.</p>
+            </div>
+        </section>
+
+        <section id="grupos" class="mb-12 bg-white rounded-lg p-6 shadow-md">
+            <h2 class="text-2xl font-bold text-agua-verde-800 mb-4">Grupos Funcionais do Diclofenaco</h2>
+            <p class="text-gray-700 mb-6">
+                A molécula do diclofenaco apresenta vários grupos funcionais importantes que determinam 
+                suas propriedades físico-químicas e atividade farmacológica:
+            </p>
+            
+            <div class="overflow-x-auto">
+                <table class="min-w-full bg-agua-verde-50 rounded-lg">
+                    <thead>
+                        <tr class="bg-agua-verde-200">
+                            <th class="px-4 py-2 text-left">Grupo Funcional</th>
+                            <th class="px-4 py-2 text-left">Estrutura</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-b border-agua-verde-100">
+                            <td class="px-4 py-2 font-semibold">Ácido carboxílico</td>
+                            <td class="px-4 py-2">-COOH</td>
+                        </tr>
+                        <tr class="border-b border-agua-verde-100">
+                            <td class="px-4 py-2 font-semibold">Amina secundária</td>
+                            <td class="px-4 py-2">-NH-</td>
+                        </tr>
+                        <tr class="border-b border-agua-verde-100">
+                            <td class="px-4 py-2 font-semibold">Grupos cloro</td>
+                            <td class="px-4 py-2">-Cl (2x)</td>
+                        </tr>
+                        <tr class="border-b border-agua-verde-100">
+                            <td class="px-4 py-2 font-semibold">Anel aromático</td>
+                            <td class="px-4 py-2">C<sub>6</sub>H<sub>5</sub></td>
+                        </tr>
+                        <tr>
+                            <td class="px-4 py-2 font-semibold">Ponte metilênica</td>
+                            <td class="px-4 py-2">-CH<sub>2</sub>-</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="cadeia" class="mb-12 bg-white rounded-lg p-6 shadow-md">
+            <h2 class="text-2xl font-bold text-agua-verde-800 mb-4">Classificação da Cadeia Carbônica</h2>
+            
+            <div class="grid md:grid-cols-2 gap-6 mb-6">
+                <div class="bg-agua-verde-50 p-4 rounded-lg">
+                    <h3 class="font-semibold text-agua-verde-700 mb-3">Classificação do Diclofenaco</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-700">
+                        <li><strong>Quanto à disposição:</strong> Cadeia mista (contém partes aberta e fechada)</li>
+                        <li><strong>Quanto aos tipos de ligação:</strong> Cadeia saturada (apenas ligações simples)</li>
+                        <li><strong>Quanto à natureza:</strong> Cadeia aromática (possui anéis benzênicos)</li>
+                        <li><strong>Quanto à polaridade:</strong> Molécula polar (devido aos grupos funcionais)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="caracteristicas" class="mb-12 bg-white rounded-lg p-6 shadow-md">
+            <h2 class="text-2xl font-bold text-agua-verde-800 mb-4">Características Químicas</h2>
+            
+            <div class="space-y-6">
+                <div>
+                    <h3 class="text-xl font-semibold text-agua-verde-700 mb-3">Propriedades Físico-Químicas</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-700">
+                        <li><strong>Solubilidade:</strong> Pouco solúvel em água, mas solúvel em solventes orgânicos</li>
+                        <li><strong>Estabilidade:</strong> Estável ao calor e à luz, mas sensível à oxidação</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-semibold text-agua-verde-700 mb-3">Propriedades</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-700">
+                        <li><strong>Absorção:</strong> Rápida e quase completa após administração oral</li>
+                        <li><strong>Metabolismo:</strong> Hepático, principalmente por CYP2C9</li>
+                        <li><strong>Excreção:</strong> Principalmente urinária (65%) e fecal (35%)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="formula" class="mb-12 bg-white rounded-lg p-6 shadow-md">
+            <h2 class="text-2xl font-bold text-agua-verde-800 mb-4">Fórmula Estrutural do Diclofenaco</h2>
+            <img src="https://raw.githubusercontent.com/seuusuario/nomedorepositorio/main/diclofenaco.png" alt="Fórmula estrutural do Diclofenaco" />
+            
+            <div class="text-center mb-6">
+                <div class="bg-agua-verde-50 p-6 rounded-lg inline-block">
+                    <img 
+                        src="https://placeholder-image-service.onrender.com/image/600x400?prompt=Chemical%20structure%20of%20Diclofenac%20showing%20two%20benzene%20rings%20connected%20by%20an%20amine%20group%2C%20with%20chlorine%20atoms%20on%20one%20ring%20and%20carboxylic%20acid%20group%20on%20the%20other&id=diclofenac-structure-001" 
+                        alt="Fórmula estrutural do Diclofenaco mostrando dois anéis benzênicos conectados por grupo amina, com átomos de cloro em um anel e grupo ácido carboxílico no outro" 
+                        class="mx-auto rounded-lg shadow-md max-w-full h-auto"
+                    />
+                </div>
+            </div>
+            
+            <div class="bg-agua-verde-100 p-4 rounded-lg">
+                <h3 class="font-semibold text-agua-verde-800 mb-2">Legenda da Estrutura:</h3>
+                <ul class="list-disc list-inside space-y-1 text-agua-verde-700">
+                    <li><strong>Anel esquerdo:</strong> Contém dois átomos de cloro nas posições 2 e 6</li>
+                    <li><strong>Anel direito:</strong> Possui o grupo ácido acético (-CH2-COOH)</li>
+                    <li><strong>Ligação central:</strong> Amida secundária conectando os dois anéis aromáticos</li>
+                    <li><strong>Átomos de cloro:</strong> Representados em verde (aumentam lipofilicidade)</li>
+                    <li><strong>Grupo carboxila:</strong> Responsável pelo caráter ácido da molécula</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="referencias" class="mb-12 bg-white rounded-lg p-6 shadow-md">
+            <h2 class="text-2xl font-bold text-agua-verde-800 mb-4">Referências Bibliográficas</h2>
+            
+            <div class="space-y-3 text-sm text-gray-700">
+                <p>1. Bulário Eletrônico da ANVISA - Diclofenaco. Disponível em: <a href="https://bulario.anvisa.gov.br/" class="text-agua-verde-600 hover:underline" target="_blank" rel="noopener noreferrer">https://bulario.anvisa.gov.br/</a></p>
+                <p>2. MedlinePlus - Diclofenaco. Disponível em: <a href="https://medlineplus.gov/druginfo/meds/a689002.html" class="text-agua-verde-600 hover:underline" target="_blank" rel="noopener noreferrer">https://medlineplus.gov/</a></p>
+                <p>3. Portal da Saúde - Ministério da Saúde. Informações sobre anti-inflamatórios. Disponível em: <a href="https://www.gov.br/saude/pt-br" class="text-agua-verde-600 hover:underline" target="_blank" rel="noopener noreferrer">https://www.gov.br/saude/pt-br</a></p>
+                <p>4. Farmácia Popular do Brasil - Medicamentos. Disponível em: <a href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/f/farmacia-popular" class="text-agua-verde-600 hover:underline" target="_blank" rel="noopener noreferrer">https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/f/farmacia-popular</a></p>
+                <p>5. Tabela de Medicamentos da ANVISA. Disponível em: <a href="https://consultas.anvisa.gov.br/#/medic
